@@ -1,0 +1,50 @@
+.connection-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.connection-status__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* Connected */
+.status--connected {
+  background: #dcfce7;
+  color: #15803d;
+}
+.status--connected .connection-status__dot {
+  background: #16a34a;
+}
+
+/* Reconnecting */
+.status--reconnecting {
+  background: #fef9c3;
+  color: #a16207;
+}
+.status--reconnecting .connection-status__dot {
+  background: #ca8a04;
+  animation: pulse 1.2s ease-in-out infinite;
+}
+
+/* Disconnected */
+.status--disconnected {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+.status--disconnected .connection-status__dot {
+  background: #dc2626;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.4; transform: scale(0.85); }
+}

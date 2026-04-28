@@ -1,0 +1,120 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ── Header ─────────────────────────────── */
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  height: 60px;
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.06);
+}
+
+.app-header__brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.app-header__logo {
+  font-size: 1.4rem;
+}
+
+.app-header__title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.app-header__right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.notification-wrapper {
+  position: relative;
+}
+
+/* ── Main / Hero ─────────────────────────── */
+.app-main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px;
+}
+
+.app-hero {
+  text-align: center;
+  max-width: 480px;
+  width: 100%;
+}
+
+.app-hero__heading {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.app-hero__sub {
+  font-size: 0.95rem;
+  color: #6b7280;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+/* ── Stats ───────────────────────────────── */
+.app-stats {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 24px 32px;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.05);
+  margin-bottom: 24px;
+}
+
+.app-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.app-stat__value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1;
+}
+
+.app-stat__value--accent  { color: #ef4444; }
+.app-stat__value--green   { color: #16a34a; }
+.app-stat__value--yellow  { color: #ca8a04; }
+.app-stat__value--red     { color: #dc2626; }
+
+.app-stat__label {
+  font-size: 0.72rem;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-weight: 500;
+}
+
+.app-hero__hint {
+  font-size: 0.82rem;
+  color: #9ca3af;
+}
