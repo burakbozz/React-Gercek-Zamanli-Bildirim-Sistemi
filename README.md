@@ -2,6 +2,10 @@
 
 React + TypeScript ile WebSocket tabanlı gerçek zamanlı bildirim sistemi. Filo yönetim senaryoları için servis talepleri, araç arızaları ve bakım bildirimleri anlık olarak görüntülenir.
 
+## Demo
+
+[video/Gercek-Zamanli-Bildirim-Sistemi.mp4](video/Gercek-Zamanli-Bildirim-Sistemi.mp4)
+
 ## Özellikler
 
 - **Gerçek WebSocket bağlantısı** — polling yok, native `WebSocket` API
